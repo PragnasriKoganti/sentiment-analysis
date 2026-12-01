@@ -1,0 +1,264 @@
+review_text,category,label,predicted_label,confidence
+Very happy with this cookbook. Durable and exactly as described.,Books,1,positive,0.8610090613365173
+"Perfect winter coat for the price, will buy again.",Clothing,1,positive,0.8599315285682678
+"Very disappointed with this remote control car, not as described at all.",Toys,0,negative,0.6896256804466248
+"Would not recommend this backpack, customer support was unhelpful.",Clothing,0,negative,0.6798612475395203
+Absolutely love this self help book! Works perfectly and arrived early.,Books,1,positive,0.860278308391571
+"Terrible tennis racket, broke after two days of use.",Sports,0,negative,0.7356628775596619
+"Would not recommend this pair of shoes, customer support was unhelpful.",Clothing,0,negative,0.6856593489646912
+Impressed with the build quality of this phone charger.,Electronics,1,positive,0.8234938979148865
+Very happy with this biography. Durable and exactly as described.,Books,1,positive,0.8390950560569763
+Very happy with this tennis racket. Durable and exactly as described.,Sports,1,positive,0.8565840125083923
+Very happy with this yoga mat. Durable and exactly as described.,Sports,1,positive,0.8546604514122009
+"The bluetooth speaker works flawlessly, five stars from me.",Electronics,1,positive,0.8417913913726807
+"Perfect bluetooth speaker for the price, will buy again.",Electronics,1,positive,0.850047767162323
+"Great quality cookware set, exceeded my expectations. Highly recommend.",Home & Kitchen,1,positive,0.8701990842819214
+"Excellent vacuum cleaner, fast shipping and great customer service.",Home & Kitchen,1,positive,0.829272985458374
+The tennis racket stopped working within a week. Waste of money.,Sports,0,negative,0.7502713203430176
+The water bottle is cheaply made and overpriced.,Sports,0,negative,0.7113307118415833
+The cookware set stopped working within a week. Waste of money.,Home & Kitchen,0,negative,0.7514314651489258
+"This vacuum cleaner is a scam, doesn't match the pictures.",Home & Kitchen,0,negative,0.7412951588630676
+"This building blocks set is amazing, best purchase I made this year.",Toys,1,positive,0.8586705923080444
+"This novel is a scam, doesn't match the pictures.",Books,0,negative,0.7086176872253418
+Impressed with the build quality of this water bottle.,Sports,1,positive,0.8361478447914124
+"Excellent phone charger, fast shipping and great customer service.",Electronics,1,positive,0.832843005657196
+Very happy with this blender. Durable and exactly as described.,Home & Kitchen,1,positive,0.8485249876976013
+Impressed with the build quality of this cookware set.,Home & Kitchen,1,positive,0.825941801071167
+"The vacuum cleaner works flawlessly, five stars from me.",Home & Kitchen,1,positive,0.8413079977035522
+"Awful experience, the cookbook arrived defective.",Books,0,negative,0.6643589735031128
+"This board game is amazing, best purchase I made this year.",Toys,1,positive,0.8563695549964905
+"This air fryer is amazing, best purchase I made this year.",Home & Kitchen,1,positive,0.8569507598876953
+Impressed with the build quality of this bluetooth speaker.,Electronics,1,positive,0.8301894664764404
+Absolutely love this puzzle! Works perfectly and arrived early.,Toys,1,positive,0.8657577037811279
+"This t shirt is a scam, doesn't match the pictures.",Clothing,0,negative,0.7282507419586182
+Very happy with this water bottle. Durable and exactly as described.,Sports,1,positive,0.8538247346878052
+Absolutely love this tennis racket! Works perfectly and arrived early.,Sports,1,positive,0.8677793741226196
+The blender stopped working within a week. Waste of money.,Home & Kitchen,0,negative,0.7472273111343384
+"Awful experience, the water bottle arrived defective.",Sports,0,negative,0.67414790391922
+"Excellent cookware set, fast shipping and great customer service.",Home & Kitchen,1,positive,0.8384642004966736
+"Poor quality cookbook, packaging was also damaged.",Books,0,negative,0.7336458563804626
+"This yoga mat is amazing, best purchase I made this year.",Sports,1,positive,0.8556616902351379
+"Great quality vacuum cleaner, exceeded my expectations. Highly recommend.",Home & Kitchen,1,positive,0.8704448938369751
+"This dumbbell set is a scam, doesn't match the pictures.",Sports,0,negative,0.7408198714256287
+The board game is cheaply made and overpriced.,Toys,0,negative,0.7093655467033386
+The smartwatch stopped working within a week. Waste of money.,Electronics,0,negative,0.7409085631370544
+Absolutely love this novel! Works perfectly and arrived early.,Books,1,positive,0.8624491095542908
+The phone charger stopped working within a week. Waste of money.,Electronics,0,negative,0.7397779226303101
+"Great quality action figure, exceeded my expectations. Highly recommend.",Toys,1,positive,0.8693464994430542
+The coffee maker stopped working within a week. Waste of money.,Home & Kitchen,0,negative,0.7441751956939697
+"Poor quality running shoes, packaging was also damaged.",Sports,0,negative,0.7211357355117798
+"This pair of shoes is amazing, best purchase I made this year.",Clothing,1,positive,0.8563909530639648
+"The water bottle works flawlessly, five stars from me.",Sports,1,positive,0.8474422693252563
+The vacuum cleaner is cheaply made and overpriced.,Home & Kitchen,0,negative,0.6997473835945129
+"Perfect self help book for the price, will buy again.",Books,1,positive,0.8619916439056396
+"The headphones works flawlessly, five stars from me.",Electronics,1,positive,0.8395627737045288
+Impressed with the build quality of this vacuum cleaner.,Home & Kitchen,1,positive,0.8227007985115051
+"Excellent action figure, fast shipping and great customer service.",Toys,1,positive,0.8310391306877136
+"Perfect tennis racket for the price, will buy again.",Sports,1,positive,0.8557063937187195
+Very happy with this action figure. Durable and exactly as described.,Toys,1,positive,0.8557830452919006
+"Would not recommend this air fryer, customer support was unhelpful.",Home & Kitchen,0,negative,0.6897825002670288
+"Poor quality tennis racket, packaging was also damaged.",Sports,0,negative,0.7252029180526733
+"This tennis racket is amazing, best purchase I made this year.",Sports,1,positive,0.8561184406280518
+"Great quality webcam, exceeded my expectations. Highly recommend.",Electronics,1,positive,0.8681368231773376
+"Very disappointed with this t shirt, not as described at all.",Clothing,0,negative,0.6841259002685547
+"The biography works flawlessly, five stars from me.",Books,1,positive,0.8033980131149292
+"Very disappointed with this backpack, not as described at all.",Clothing,0,negative,0.6838644742965698
+Absolutely love this smartwatch! Works perfectly and arrived early.,Electronics,1,positive,0.8624051213264465
+"This novel is amazing, best purchase I made this year.",Books,1,positive,0.8523920178413391
+Very happy with this running shoes. Durable and exactly as described.,Sports,1,positive,0.8517650365829468
+"The dumbbell set works flawlessly, five stars from me.",Sports,1,positive,0.8381873965263367
+Very happy with this vacuum cleaner. Durable and exactly as described.,Home & Kitchen,1,positive,0.8452816605567932
+"This textbook is amazing, best purchase I made this year.",Books,1,positive,0.859789252281189
+Absolutely love this cookware set! Works perfectly and arrived early.,Home & Kitchen,1,positive,0.8664672374725342
+"Would not recommend this vacuum cleaner, customer support was unhelpful.",Home & Kitchen,0,negative,0.6961897015571594
+"The self help book works flawlessly, five stars from me.",Books,1,positive,0.8323821425437927
+Impressed with the build quality of this puzzle.,Toys,1,positive,0.8180785775184631
+"Poor quality remote control car, packaging was also damaged.",Toys,0,negative,0.7232429385185242
+"The pair of shoes works flawlessly, five stars from me.",Clothing,1,positive,0.8451263308525085
+"Would not recommend this water bottle, customer support was unhelpful.",Sports,0,negative,0.6948912143707275
+"Great quality building blocks set, exceeded my expectations. Highly recommend.",Toys,1,positive,0.8679516911506653
+"The action figure works flawlessly, five stars from me.",Toys,1,positive,0.8334109783172607
+Very happy with this building blocks set. Durable and exactly as described.,Toys,1,positive,0.8513980507850647
+"Would not recommend this running shoes, customer support was unhelpful.",Sports,0,negative,0.6817405819892883
+The textbook stopped working within a week. Waste of money.,Books,0,negative,0.7400060296058655
+Absolutely love this running shoes! Works perfectly and arrived early.,Sports,1,positive,0.8667449355125427
+Very happy with this remote control car. Durable and exactly as described.,Toys,1,positive,0.8504067063331604
+"Poor quality puzzle, packaging was also damaged.",Toys,0,negative,0.7337400913238525
+Very happy with this puzzle. Durable and exactly as described.,Toys,1,positive,0.8478178381919861
+"The air fryer works flawlessly, five stars from me.",Home & Kitchen,1,positive,0.8437139391899109
+Absolutely love this headphones! Works perfectly and arrived early.,Electronics,1,positive,0.8663496375083923
+"Would not recommend this novel, customer support was unhelpful.",Books,0,negative,0.6839383840560913
+The headphones is cheaply made and overpriced.,Electronics,0,negative,0.71302330493927
+"Terrible phone charger, broke after two days of use.",Electronics,0,negative,0.7486118674278259
+Very happy with this backpack. Durable and exactly as described.,Clothing,1,positive,0.8606049418449402
+"Awful experience, the self help book arrived defective.",Books,0,negative,0.6817721724510193
+Absolutely love this pair of shoes! Works perfectly and arrived early.,Clothing,1,positive,0.8634176850318909
+The running shoes is cheaply made and overpriced.,Sports,0,negative,0.7093973755836487
+"Terrible building blocks set, broke after two days of use.",Toys,0,negative,0.7400220036506653
+"Poor quality pair of shoes, packaging was also damaged.",Clothing,0,negative,0.7224449515342712
+"This action figure is amazing, best purchase I made this year.",Toys,1,positive,0.8500304818153381
+"This self help book is a scam, doesn't match the pictures.",Books,0,negative,0.7328529953956604
+"Very disappointed with this webcam, not as described at all.",Electronics,0,negative,0.7040508985519409
+"Would not recommend this webcam, customer support was unhelpful.",Electronics,0,negative,0.6981863379478455
+"Awful experience, the biography arrived defective.",Books,0,negative,0.6633459329605103
+Absolutely love this vacuum cleaner! Works perfectly and arrived early.,Home & Kitchen,1,positive,0.8662295937538147
+Impressed with the build quality of this biography.,Books,1,positive,0.8109874725341797
+"Great quality air fryer, exceeded my expectations. Highly recommend.",Home & Kitchen,1,positive,0.8714502453804016
+"Terrible cookware set, broke after two days of use.",Home & Kitchen,0,negative,0.7591432332992554
+"Very disappointed with this blender, not as described at all.",Home & Kitchen,0,negative,0.6806578040122986
+Absolutely love this cookbook! Works perfectly and arrived early.,Books,1,positive,0.8673588037490845
+"Perfect dumbbell set for the price, will buy again.",Sports,1,positive,0.8614054322242737
+"This blender is a scam, doesn't match the pictures.",Home & Kitchen,0,negative,0.7402476072311401
+"Poor quality building blocks set, packaging was also damaged.",Toys,0,negative,0.7344813346862793
+"Very disappointed with this water bottle, not as described at all.",Sports,0,negative,0.6855626106262207
+"This cookbook is amazing, best purchase I made this year.",Books,1,positive,0.8632590174674988
+"Perfect puzzle for the price, will buy again.",Toys,1,positive,0.8516587018966675
+The blender is cheaply made and overpriced.,Home & Kitchen,0,negative,0.708170473575592
+"Excellent jacket, fast shipping and great customer service.",Clothing,1,positive,0.8516344428062439
+The phone charger is cheaply made and overpriced.,Electronics,0,negative,0.7048203349113464
+"Awful experience, the cookware set arrived defective.",Home & Kitchen,0,negative,0.6935815215110779
+Very happy with this headphones. Durable and exactly as described.,Electronics,1,positive,0.857911229133606
+Very happy with this coffee maker. Durable and exactly as described.,Home & Kitchen,1,positive,0.850023627281189
+"Would not recommend this cookware set, customer support was unhelpful.",Home & Kitchen,0,negative,0.706620454788208
+Very happy with this textbook. Durable and exactly as described.,Books,1,positive,0.8586313128471375
+"Perfect yoga mat for the price, will buy again.",Sports,1,positive,0.8512504696846008
+"This running shoes is amazing, best purchase I made this year.",Sports,1,positive,0.8594100475311279
+"Excellent cookbook, fast shipping and great customer service.",Books,1,positive,0.8376730680465698
+The water bottle stopped working within a week. Waste of money.,Sports,0,negative,0.7455236315727234
+"Great quality jacket, exceeded my expectations. Highly recommend.",Clothing,1,positive,0.8730630278587341
+"Excellent pair of shoes, fast shipping and great customer service.",Clothing,1,positive,0.8362112045288086
+"Terrible action figure, broke after two days of use.",Toys,0,negative,0.7474181056022644
+"Excellent board game, fast shipping and great customer service.",Toys,1,positive,0.8323779106140137
+The remote control car is cheaply made and overpriced.,Toys,0,negative,0.7079615592956543
+"Perfect remote control car for the price, will buy again.",Toys,1,positive,0.8565924167633057
+"Perfect phone charger for the price, will buy again.",Electronics,1,positive,0.8557767868041992
+"Excellent smartwatch, fast shipping and great customer service.",Electronics,1,positive,0.8361902832984924
+"Terrible dumbbell set, broke after two days of use.",Sports,0,negative,0.7442375421524048
+"Excellent running shoes, fast shipping and great customer service.",Sports,1,positive,0.8305509090423584
+"Awful experience, the running shoes arrived defective.",Sports,0,negative,0.6633540391921997
+"Terrible puzzle, broke after two days of use.",Toys,0,negative,0.7452048063278198
+"Terrible bluetooth speaker, broke after two days of use.",Electronics,0,negative,0.7537835836410522
+The winter coat is cheaply made and overpriced.,Clothing,0,negative,0.6809552907943726
+"Very disappointed with this textbook, not as described at all.",Books,0,negative,0.6877749562263489
+"Great quality blender, exceeded my expectations. Highly recommend.",Home & Kitchen,1,positive,0.8721880912780762
+"Awful experience, the bluetooth speaker arrived defective.",Electronics,0,negative,0.6683474779129028
+Absolutely love this textbook! Works perfectly and arrived early.,Books,1,positive,0.8666836619377136
+"The yoga mat works flawlessly, five stars from me.",Sports,1,positive,0.839543879032135
+Absolutely love this blender! Works perfectly and arrived early.,Home & Kitchen,1,positive,0.8682131767272949
+"Would not recommend this headphones, customer support was unhelpful.",Electronics,0,negative,0.6916249394416809
+"Terrible pair of shoes, broke after two days of use.",Clothing,0,negative,0.7335271835327148
+"The building blocks set works flawlessly, five stars from me.",Toys,1,positive,0.8406440019607544
+"Excellent building blocks set, fast shipping and great customer service.",Toys,1,positive,0.8353775143623352
+The biography is cheaply made and overpriced.,Books,0,negative,0.7062541246414185
+"The winter coat works flawlessly, five stars from me.",Clothing,1,positive,0.85210782289505
+"Very disappointed with this coffee maker, not as described at all.",Home & Kitchen,0,negative,0.6702448129653931
+The biography stopped working within a week. Waste of money.,Books,0,negative,0.7517275810241699
+"Very disappointed with this bluetooth speaker, not as described at all.",Electronics,0,negative,0.6924262642860413
+"Perfect backpack for the price, will buy again.",Clothing,1,positive,0.8631014227867126
+The cookware set is cheaply made and overpriced.,Home & Kitchen,0,negative,0.7115498781204224
+"Perfect building blocks set for the price, will buy again.",Toys,1,positive,0.8562676310539246
+The cookbook is cheaply made and overpriced.,Books,0,negative,0.709520697593689
+"This puzzle is a scam, doesn't match the pictures.",Toys,0,negative,0.7314157485961914
+"This coffee maker is a scam, doesn't match the pictures.",Home & Kitchen,0,negative,0.7389436960220337
+"Terrible self help book, broke after two days of use.",Books,0,negative,0.748734712600708
+"Great quality board game, exceeded my expectations. Highly recommend.",Toys,1,positive,0.8693625330924988
+Very happy with this winter coat. Durable and exactly as described.,Clothing,1,positive,0.847541332244873
+The backpack stopped working within a week. Waste of money.,Clothing,0,negative,0.7486875057220459
+The self help book stopped working within a week. Waste of money.,Books,0,negative,0.7508251667022705
+"Would not recommend this tennis racket, customer support was unhelpful.",Sports,0,negative,0.6950190663337708
+"Would not recommend this remote control car, customer support was unhelpful.",Toys,0,negative,0.6971423029899597
+"Excellent air fryer, fast shipping and great customer service.",Home & Kitchen,1,positive,0.8301534056663513
+"Awful experience, the board game arrived defective.",Toys,0,negative,0.6831041574478149
+Absolutely love this action figure! Works perfectly and arrived early.,Toys,1,positive,0.8647748231887817
+"Perfect jacket for the price, will buy again.",Clothing,1,positive,0.8618669509887695
+"Awful experience, the dumbbell set arrived defective.",Sports,0,negative,0.666793942451477
+"Excellent tennis racket, fast shipping and great customer service.",Sports,1,positive,0.8295777440071106
+"Poor quality self help book, packaging was also damaged.",Books,0,negative,0.7250309586524963
+"The novel works flawlessly, five stars from me.",Books,1,positive,0.7995405197143555
+"The textbook works flawlessly, five stars from me.",Books,1,positive,0.8359273076057434
+"Awful experience, the yoga mat arrived defective.",Sports,0,negative,0.6623469591140747
+Very happy with this bluetooth speaker. Durable and exactly as described.,Electronics,1,positive,0.8499853014945984
+"Perfect board game for the price, will buy again.",Toys,1,positive,0.83546382188797
+"Great quality tennis racket, exceeded my expectations. Highly recommend.",Sports,1,positive,0.8708194494247437
+Impressed with the build quality of this air fryer.,Home & Kitchen,1,positive,0.830917239189148
+The puzzle is cheaply made and overpriced.,Toys,0,negative,0.7160952687263489
+"This jacket is amazing, best purchase I made this year.",Clothing,1,positive,0.8511542081832886
+"Excellent water bottle, fast shipping and great customer service.",Sports,1,positive,0.8304466605186462
+Absolutely love this t shirt! Works perfectly and arrived early.,Clothing,1,positive,0.865876317024231
+"Terrible smartwatch, broke after two days of use.",Electronics,0,negative,0.7432268261909485
+"Terrible backpack, broke after two days of use.",Clothing,0,negative,0.7458149194717407
+"Very disappointed with this air fryer, not as described at all.",Home & Kitchen,0,negative,0.686829686164856
+"Great quality winter coat, exceeded my expectations. Highly recommend.",Clothing,1,positive,0.868044376373291
+"Poor quality headphones, packaging was also damaged.",Electronics,0,negative,0.7317240834236145
+"Great quality cookbook, exceeded my expectations. Highly recommend.",Books,1,positive,0.8726691603660583
+"The remote control car works flawlessly, five stars from me.",Toys,1,positive,0.8427258729934692
+"Excellent self help book, fast shipping and great customer service.",Books,1,positive,0.8370871543884277
+"Poor quality air fryer, packaging was also damaged.",Home & Kitchen,0,negative,0.7286791205406189
+"This action figure is a scam, doesn't match the pictures.",Toys,0,negative,0.7359196543693542
+"Awful experience, the air fryer arrived defective.",Home & Kitchen,0,negative,0.6609174013137817
+"Perfect biography for the price, will buy again.",Books,1,positive,0.8529729843139648
+The bluetooth speaker stopped working within a week. Waste of money.,Electronics,0,negative,0.7540832757949829
+"Perfect pair of shoes for the price, will buy again.",Clothing,1,positive,0.8614476323127747
+"This coffee maker is amazing, best purchase I made this year.",Home & Kitchen,1,positive,0.853126585483551
+"Awful experience, the backpack arrived defective.",Clothing,0,negative,0.6513846516609192
+"Awful experience, the puzzle arrived defective.",Toys,0,negative,0.6498234868049622
+Impressed with the build quality of this building blocks set.,Toys,1,positive,0.8245958089828491
+"Very disappointed with this cookbook, not as described at all.",Books,0,negative,0.683540403842926
+"This water bottle is amazing, best purchase I made this year.",Sports,1,positive,0.8554357290267944
+"Terrible cookbook, broke after two days of use.",Books,0,negative,0.7616011500358582
+Very happy with this t shirt. Durable and exactly as described.,Clothing,1,positive,0.8531366586685181
+"Excellent coffee maker, fast shipping and great customer service.",Home & Kitchen,1,positive,0.8284263014793396
+"Very disappointed with this biography, not as described at all.",Books,0,negative,0.6849934458732605
+The headphones stopped working within a week. Waste of money.,Electronics,0,negative,0.7392684817314148
+Impressed with the build quality of this backpack.,Clothing,1,positive,0.8408823013305664
+"This textbook is a scam, doesn't match the pictures.",Books,0,negative,0.7362212538719177
+"Excellent textbook, fast shipping and great customer service.",Books,1,positive,0.8480594754219055
+The webcam stopped working within a week. Waste of money.,Electronics,0,negative,0.7564258575439453
+"This air fryer is a scam, doesn't match the pictures.",Home & Kitchen,0,negative,0.7360029816627502
+"Great quality t shirt, exceeded my expectations. Highly recommend.",Clothing,1,positive,0.8697739839553833
+"Would not recommend this textbook, customer support was unhelpful.",Books,0,negative,0.6913006901741028
+The action figure is cheaply made and overpriced.,Toys,0,negative,0.7003349661827087
+"This blender is amazing, best purchase I made this year.",Home & Kitchen,1,positive,0.8551798462867737
+"Would not recommend this smartwatch, customer support was unhelpful.",Electronics,0,negative,0.6959835886955261
+Very happy with this novel. Durable and exactly as described.,Books,1,positive,0.864507257938385
+"Perfect coffee maker for the price, will buy again.",Home & Kitchen,1,positive,0.8566166758537292
+"Would not recommend this puzzle, customer support was unhelpful.",Toys,0,negative,0.697655439376831
+"This cookware set is a scam, doesn't match the pictures.",Home & Kitchen,0,negative,0.7408406734466553
+"Great quality phone charger, exceeded my expectations. Highly recommend.",Electronics,1,positive,0.8712330460548401
+"Poor quality cookware set, packaging was also damaged.",Home & Kitchen,0,negative,0.7413131594657898
+"Great quality water bottle, exceeded my expectations. Highly recommend.",Sports,1,positive,0.8693578839302063
+Very happy with this air fryer. Durable and exactly as described.,Home & Kitchen,1,positive,0.850635826587677
+"Terrible coffee maker, broke after two days of use.",Home & Kitchen,0,negative,0.7550116777420044
+"This biography is amazing, best purchase I made this year.",Books,1,positive,0.8432948589324951
+"Terrible air fryer, broke after two days of use.",Home & Kitchen,0,negative,0.7425905466079712
+The bluetooth speaker is cheaply made and overpriced.,Electronics,0,negative,0.7044962048530579
+The air fryer stopped working within a week. Waste of money.,Home & Kitchen,0,negative,0.7442625761032104
+"Very disappointed with this smartwatch, not as described at all.",Electronics,0,negative,0.6906653046607971
+"Would not recommend this winter coat, customer support was unhelpful.",Clothing,0,negative,0.684634804725647
+The pair of shoes stopped working within a week. Waste of money.,Clothing,0,negative,0.7343246936798096
+"The cookware set works flawlessly, five stars from me.",Home & Kitchen,1,positive,0.8375067114830017
+"This winter coat is amazing, best purchase I made this year.",Clothing,1,positive,0.8526575565338135
+"Very disappointed with this board game, not as described at all.",Toys,0,negative,0.6829354166984558
+"Excellent winter coat, fast shipping and great customer service.",Clothing,1,positive,0.8391638994216919
+Impressed with the build quality of this dumbbell set.,Sports,1,positive,0.8251166939735413
+"This webcam is a scam, doesn't match the pictures.",Electronics,0,negative,0.7353354096412659
+Impressed with the build quality of this self help book.,Books,1,positive,0.8355104327201843
+Impressed with the build quality of this jacket.,Clothing,1,positive,0.8387807607650757
+"Poor quality webcam, packaging was also damaged.",Electronics,0,negative,0.7295560836791992
+"Poor quality novel, packaging was also damaged.",Books,0,negative,0.7362344861030579
+"Would not recommend this dumbbell set, customer support was unhelpful.",Sports,0,negative,0.6962514519691467
+"Very disappointed with this building blocks set, not as described at all.",Toys,0,negative,0.6827475428581238
+Impressed with the build quality of this winter coat.,Clothing,1,positive,0.8252320289611816
+"Perfect running shoes for the price, will buy again.",Sports,1,positive,0.8615549206733704
+Very happy with this cookware set. Durable and exactly as described.,Home & Kitchen,1,positive,0.8530289530754089
+"Poor quality vacuum cleaner, packaging was also damaged.",Home & Kitchen,0,negative,0.7267667055130005
+"This puzzle is amazing, best purchase I made this year.",Toys,1,positive,0.8611610531806946
+"This tennis racket is a scam, doesn't match the pictures.",Sports,0,negative,0.7297087907791138
+"Excellent dumbbell set, fast shipping and great customer service.",Sports,1,positive,0.840614914894104
+"Great quality dumbbell set, exceeded my expectations. Highly recommend.",Sports,1,positive,0.8735733032226562
+The winter coat stopped working within a week. Waste of money.,Clothing,0,negative,0.7400974631309509
+"This remote control car is amazing, best purchase I made this year.",Toys,1,positive,0.8528079390525818
+"This water bottle is a scam, doesn't match the pictures.",Sports,0,negative,0.7397474646568298
+"Awful experience, the building blocks set arrived defective.",Toys,0,negative,0.672522246837616
+"The t shirt works flawlessly, five stars from me.",Clothing,1,positive,0.8356434106826782
+The novel stopped working within a week. Waste of money.,Books,0,negative,0.7417363524436951

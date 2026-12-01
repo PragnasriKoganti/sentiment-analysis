@@ -1,0 +1,214 @@
+{
+  "total_reviews": 263,
+  "overall_sentiment": {
+    "positive": 140,
+    "negative": 123,
+    "positive_ratio": 0.532,
+    "negative_ratio": 0.468
+  },
+  "sentiment_by_category": {
+    "Books": {
+      "negative": 0.478,
+      "positive": 0.522
+    },
+    "Clothing": {
+      "negative": 0.368,
+      "positive": 0.632
+    },
+    "Electronics": {
+      "negative": 0.6,
+      "positive": 0.4
+    },
+    "Home & Kitchen": {
+      "negative": 0.5,
+      "positive": 0.5
+    },
+    "Sports": {
+      "negative": 0.435,
+      "positive": 0.565
+    },
+    "Toys": {
+      "negative": 0.435,
+      "positive": 0.565
+    }
+  },
+  "top_negative_keywords": [
+    [
+      "stopped",
+      18
+    ],
+    [
+      "working",
+      18
+    ],
+    [
+      "within",
+      18
+    ],
+    [
+      "week",
+      18
+    ],
+    [
+      "waste",
+      18
+    ],
+    [
+      "money",
+      18
+    ],
+    [
+      "recommend",
+      17
+    ],
+    [
+      "customer",
+      17
+    ],
+    [
+      "support",
+      17
+    ],
+    [
+      "unhelpful",
+      17
+    ],
+    [
+      "disappointed",
+      15
+    ],
+    [
+      "described",
+      15
+    ],
+    [
+      "all",
+      15
+    ],
+    [
+      "terrible",
+      15
+    ],
+    [
+      "broke",
+      15
+    ],
+    [
+      "after",
+      15
+    ],
+    [
+      "two",
+      15
+    ],
+    [
+      "days",
+      15
+    ],
+    [
+      "use",
+      15
+    ],
+    [
+      "cheaply",
+      15
+    ]
+  ],
+  "top_positive_keywords": [
+    [
+      "great",
+      35
+    ],
+    [
+      "works",
+      33
+    ],
+    [
+      "quality",
+      30
+    ],
+    [
+      "happy",
+      22
+    ],
+    [
+      "durable",
+      22
+    ],
+    [
+      "exactly",
+      22
+    ],
+    [
+      "described",
+      22
+    ],
+    [
+      "excellent",
+      19
+    ],
+    [
+      "fast",
+      19
+    ],
+    [
+      "shipping",
+      19
+    ],
+    [
+      "customer",
+      19
+    ],
+    [
+      "service",
+      19
+    ],
+    [
+      "amazing",
+      19
+    ],
+    [
+      "best",
+      19
+    ],
+    [
+      "made",
+      19
+    ],
+    [
+      "year",
+      19
+    ],
+    [
+      "flawlessly",
+      18
+    ],
+    [
+      "five",
+      18
+    ],
+    [
+      "stars",
+      18
+    ],
+    [
+      "from",
+      18
+    ]
+  ],
+  "alerts": [
+    "ALERT: Negative review ratio (46.8%) exceeds threshold (35%).",
+    "ALERT: Category 'Books' has 47.8% negative reviews.",
+    "ALERT: Category 'Clothing' has 36.8% negative reviews.",
+    "ALERT: Category 'Electronics' has 60.0% negative reviews.",
+    "ALERT: Category 'Home & Kitchen' has 50.0% negative reviews.",
+    "ALERT: Category 'Sports' has 43.5% negative reviews.",
+    "ALERT: Category 'Toys' has 43.5% negative reviews."
+  ],
+  "recommendations": [
+    "Overall negative sentiment is high (46.8%) - prioritize a root-cause review of recent products/listings.",
+    "'Electronics' has the highest negative rate (60.0%) - consider a quality audit for this category.",
+    "Most frequent complaint keywords: stopped, working, within, week, waste. Strong candidates for QA / support-team focus.",
+    "Customers most often praise: great, works, quality, happy, durable. Consider highlighting these in marketing copy."
+  ]
+}
